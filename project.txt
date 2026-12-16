@@ -1,0 +1,9 @@
+Project Name: Student Management System
+
+Description:
+A simple application to manage student records.
+
+Technologies Used:
+- Python
+- Git
+- GitHub

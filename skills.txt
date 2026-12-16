@@ -1,0 +1,10 @@
+Programming Languages:
+- Python
+- Java
+- C
+
+Technologies:
+- Machine Learning
+- Data Science
+- Git
+- GitHub
