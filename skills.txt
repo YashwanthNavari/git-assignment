@@ -2,9 +2,11 @@ Programming Languages:
 - Python
 - Java
 - C
+- JavaScript
 
 Technologies:
 - Machine Learning
 - Data Science
 - Git
 - GitHub
+- Version Control
